@@ -58,7 +58,7 @@ function App() {
 
   return (
     <div className="container">
-      <h1>ToDo App Avançado</h1>
+      <h1>Lista de tarefas</h1>
       <TodoForm addTodo={addTodo} />
 
       {/* 🔹 Filtros */}
